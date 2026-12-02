@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local datasets and generated Gradio files
+/datasets/
+/.gradio/
+
+# Local credentials and environment variables
+.env
+.env.*
+!.env.example
+.kaggle/
+kaggle.json
