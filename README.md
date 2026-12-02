@@ -2,8 +2,26 @@ Arquitetura CNN (Redes Neurais Convolucionais)
 
 Discplina: Redes Neurais Artificiais
 Porfessor(a): Vitória Freire
-Integrantes: Enzo Rafael, Gabriel Alessandro, Luis Felipe ,Pedro Henrique e Vinícius Marques
+Integrantes: Enzo Melo, Gabriel Alessandro, Luis Felipe ,Pedro Henrique e Vinícius Marques
 
+
+# Como rodar o projeto?
+## Para rodar o projeto, primeiro é preciso ter a versão do python 3.12 devido aos requisitos só suportarem essa versão, rode
+```bash
+winget install Python.Python.3.12
+```
+## E depois crie o venv (lembre de reiniciar o terminal para que a versão nova do python carregue corretamente)
+```bash
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+## Agora instale as dependencias
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+# Descrição
 A seguinte projeto descreve, mostra, analisa, comenta e demostra sobre uma arquitetura usada em deeep learning. O projeto, foi feito para aplicação de conceitos estudados em sala de aula, como também para aprefeiçoamento da aparendizagem. 
 
 Ferramentas utilizadas: Linguagem de programação Python (e suas respctivos modulos), Visual Studio Code, Kaggle
